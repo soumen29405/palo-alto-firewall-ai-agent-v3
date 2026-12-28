@@ -1,0 +1,4 @@
+name,action,source,destination,application,log_end,security_profile,disabled
+demo-wide,allow,any,any,any,no,no,no
+demo-web,allow,trusted,web-servers,web-browsing,yes,yes,no
+demo-deny,deny,any,any,any,no,no,no
